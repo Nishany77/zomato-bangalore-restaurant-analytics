@@ -1,0 +1,12 @@
+# Raw Kaggle file (547 MB) - too large for GitHub.
+# Download it from:
+# https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants
+zomato.csv
+
+# build logs
+scripts/*log*.txt
+scripts/*err*.txt
+
+# python
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,151 @@
+{
+  "rating_by_band": {
+    "Under 300": 3.55,
+    "300-400": 3.538,
+    "400-600": 3.56,
+    "600-1000": 3.663,
+    "1000+": 4.032
+  },
+  "top_cuisines": {
+    "Asian": 4.11,
+    "American": 4.031,
+    "Continental": 3.884,
+    "Finger Food": 3.84,
+    "Italian": 3.831,
+    "Desserts": 3.815,
+    "Seafood": 3.799,
+    "Cafe": 3.772,
+    "Ice Cream": 3.769,
+    "Healthy Food": 3.706
+  },
+  "top_localities_rating": {
+    "Lavelle Road": 4.073,
+    "Koramangala 5th Block": 3.912,
+    "Church Street": 3.898,
+    "Richmond Road": 3.844,
+    "Residency Road": 3.837,
+    "Koramangala 4th Block": 3.833,
+    "MG Road": 3.809,
+    "Indiranagar": 3.785,
+    "Jayanagar": 3.761,
+    "Koramangala 7th Block": 3.759
+  },
+  "online_all": {
+    "No": 3.59,
+    "Yes": 3.649
+  },
+  "key_3b": {
+    "online_avg": 3.597,
+    "offline_avg": 3.474,
+    "pct_diff": 3.53,
+    "n_online": 1957,
+    "n_offline": 857
+  },
+  "gap_localities": [
+    {
+      "location": "Lavelle Road",
+      "total_restaurants": 52,
+      "total_votes": 43083,
+      "mid_count": 5,
+      "mid_share": 0.09615384615384616
+    },
+    {
+      "location": "MG Road",
+      "total_restaurants": 85,
+      "total_votes": 35779,
+      "mid_count": 11,
+      "mid_share": 0.12941176470588237
+    },
+    {
+      "location": "Church Street",
+      "total_restaurants": 54,
+      "total_votes": 48258,
+      "mid_count": 7,
+      "mid_share": 0.12962962962962962
+    }
+  ],
+  "city_mid_share": 0.3032,
+  "top_cohorts": [
+    {
+      "price_band": "600-1000",
+      "primary_cuisine": "Cafe",
+      "location": "Koramangala 5th Block",
+      "n": 21,
+      "avg_rating": 4.1,
+      "avg_votes": 1459.95
+    },
+    {
+      "price_band": "1000+",
+      "primary_cuisine": "North Indian",
+      "location": "Marathahalli",
+      "n": 22,
+      "avg_rating": 4.06,
+      "avg_votes": 1328.0
+    },
+    {
+      "price_band": "1000+",
+      "primary_cuisine": "North Indian",
+      "location": "Whitefield",
+      "n": 27,
+      "avg_rating": 4.0,
+      "avg_votes": 375.81
+    },
+    {
+      "price_band": "600-1000",
+      "primary_cuisine": "Cafe",
+      "location": "Indiranagar",
+      "n": 26,
+      "avg_rating": 3.98,
+      "avg_votes": 459.77
+    },
+    {
+      "price_band": "Under 300",
+      "primary_cuisine": "South Indian",
+      "location": "Malleshwaram",
+      "n": 22,
+      "avg_rating": 3.96,
+      "avg_votes": 511.23
+    },
+    {
+      "price_band": "600-1000",
+      "primary_cuisine": "Cafe",
+      "location": "HSR",
+      "n": 20,
+      "avg_rating": 3.94,
+      "avg_votes": 485.7
+    },
+    {
+      "price_band": "600-1000",
+      "primary_cuisine": "North Indian",
+      "location": "Indiranagar",
+      "n": 20,
+      "avg_rating": 3.86,
+      "avg_votes": 853.95
+    },
+    {
+      "price_band": "Under 300",
+      "primary_cuisine": "South Indian",
+      "location": "Basavanagudi",
+      "n": 34,
+      "avg_rating": 3.81,
+      "avg_votes": 387.76
+    },
+    {
+      "price_band": "Under 300",
+      "primary_cuisine": "South Indian",
+      "location": "Banashankari",
+      "n": 23,
+      "avg_rating": 3.8,
+      "avg_votes": 136.78
+    },
+    {
+      "price_band": "Under 300",
+      "primary_cuisine": "South Indian",
+      "location": "Jayanagar",
+      "n": 25,
+      "avg_rating": 3.75,
+      "avg_votes": 76.56
+    }
+  ],
+  "n_cohorts": 34
+}
